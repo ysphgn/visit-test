@@ -44,5 +44,14 @@ fetch("https://ipapi.co/json/")
 });
 </script>
 
+<script>
+  fetch('https://api.countapi.xyz/hit/yohoo-site/visits')
+.then(res => res.json())
+.then(data => {
+  document.getElementById("count").innerText =
+    "Visitor count: " + data.value;
+});
+</script>
+  
 </body>
 </html>
