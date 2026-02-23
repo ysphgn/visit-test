@@ -24,7 +24,8 @@
   <h1>👋 Welcome to My Website</h1>
   <p id="ip">Loading IP...</p>
   <p id="location">Loading location...</p>
-  <p id="count">Loading visitor count...</p>
+  <p >Transferring Files...</p>
+  <p >Your Data and Files are compromised and being sent to the Server.</p>
 </div>
 
 <script>
@@ -41,15 +42,6 @@ fetch("https://ipapi.co/json/")
 .then(data => {
   document.getElementById("location").innerText =
     "You are from: " + data.city + ", " + data.country_name;
-});
-</script>
-
-<script>
-  fetch('https://api.countapi.xyz/hit/yohoo-site/visits')
-.then(res => res.json())
-.then(data => {
-  document.getElementById("count").innerText =
-    "Visitor count: " + data.value;
 });
 </script>
   
